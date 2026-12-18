@@ -25,6 +25,7 @@ All entries note the license. Always check the license on the source page before
 - [itch.io game assets](https://itch.io/game-assets) — mixed licenses, lots of free packs.
 - [CraftPix](https://craftpix.net) — free section plus paid packs.
 - [Game-icons.net](https://game-icons.net) — CC BY 3.0, 4,000+ SVG icons.
+- [SpriteAI free sprite packs](https://spriteai.io/free-sprite-sheets) — CC BY 4.0. Download illustrated and pixel-art character movement strips with timing JSON; credit is required.
 
 ## 3D models
 
